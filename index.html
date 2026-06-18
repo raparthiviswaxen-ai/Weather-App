@@ -1,22 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Weather Boy</title>
-    <link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Weather App using HTML CSS JavaScript and OpenWeather API" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-<h1>Weather Boy</h1>    
- <div class="card">
-    <div class="search">
-        <input type="text" placeholder="Enter city name" spellcheck="false">
-        <button><img src="images/search.png"></button>
+
+  <main class="app">
+    <h1>🌦 Weather App</h1>
+    <p>Search any city to check live weather details.</p>
+
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city name" />
+      <button id="searchBtn">Search</button>
     </div>
- </div>
 
+    <p id="errorMsg"></p>
 
-    <script src="app.js"></script>
+    <section class="weather-card" id="weatherCard">
+      <h2 id="cityName"></h2>
+      <img id="weatherIcon" alt="Weather Icon" />
+      <h3 id="temperature"></h3>
+      <p id="description"></p>
+
+      <div class="details">
+        <p>💧 Humidity: <span id="humidity"></span></p>
+        <p>🌬 Wind Speed: <span id="wind"></span></p>
+        <p>🌡 Feels Like: <span id="feelsLike"></span></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
